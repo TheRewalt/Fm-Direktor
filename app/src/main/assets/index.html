@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>FM Direktör</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav id="nav">
+    <div class="brand"><span class="brand-dot"></span><div><b>FM Direktör</b><small id="brand-club">Teknik Direktör Masası</small></div></div>
+    <button data-act="go" data-view="office" class="nav-btn"><i>🏢</i><span>Ofis</span></button>
+    <button data-act="go" data-view="tactics" class="nav-btn"><i>📋</i><span>Taktik</span></button>
+    <button data-act="go" data-view="squad" class="nav-btn"><i>👥</i><span>Kadro</span></button>
+    <button data-act="go" data-view="scout" class="nav-btn"><i>🔎</i><span>Scout</span></button>
+    <button data-act="go" data-view="advice" class="nav-btn"><i>💡</i><span>Öneriler</span></button>
+    <button data-act="go" data-view="data" class="nav-btn"><i>⚙️</i><span>Veri</span></button>
+  </nav>
+  <main id="main"></main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card" id="modal-card"></div></div>
+<div id="toast" class="toast hidden"></div>
+<input type="file" id="file-input" accept=".html,.htm,.txt,.csv,.rtf,.json,text/html,text/plain" hidden>
+<script src="app.js"></script>
+</body>
+</html>
